@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>LifeOS AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <p style="text-align:center; opacity:0.7;">
+        Make smarter life decisions with data-driven insights
+    </p>
+
+    <h1>LifeOS AI Dashboard</h1>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2>Life Progress</h2>
+            <input type="number" id="age" placeholder="Enter your age">
+            <button onclick="calculateLife()">Calculate</button>
+            <p id="lifeResult"></p>
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Daily Tracker</h2>
+            <input id="sleep" placeholder="Sleep hours">
+            <input id="study" placeholder="Study hours">
+            <input id="spending" placeholder="Spending ($)">
+
+            <button onclick="generateAdvice()">Smart Advice</button>
+            <button onclick="speakAdvice()">🎧 Hear Your Future</button>
+
+            <p id="feedback"></p>
+        </div>
+
+        <div class="card">
+            <h2>Analytics</h2>
+            <canvas id="chart"></canvas>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
